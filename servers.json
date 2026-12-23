@@ -2,6 +2,7 @@
   "servers": [
     { "name": "StikStore", "address": "https://ani.stikstore.app" },
     { "name": "StikStore 2", "address": "https://ani2.stikstore.app" },
-    { "name": "StikStore 3", "address": "https://ani3.stikstore.app" }
+    { "name": "StikStore 3", "address": "https://ani3.stikstore.app" },
+    { "name": "iLoader", "address": "https://ani.iloader.app" }
   ]
 }
